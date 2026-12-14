@@ -1,0 +1,305 @@
+{
+  "video_path": "C:\\Users\\mumin-github-proje\\.gemini\\antigravity\\scratch\\MotionGraph\\tmp_experiments\\synth_data\\loc\\timeline_000.mp4",
+  "duration": 9.466666666666667,
+  "model_id": "cnn_lstm:cnn_lstm_best",
+  "is_calibrated": false,
+  "class_names": [
+    "background",
+    "expand_pulse",
+    "oscillate_vertical",
+    "slide_left",
+    "slide_right"
+  ],
+  "segments": [
+    {
+      "label": "slide_right",
+      "start": 1.2,
+      "end": 4.533333333333333,
+      "duration": 3.333333333333333,
+      "confidence": 0.6082604974508286,
+      "model_id": "cnn_lstm:cnn_lstm_best",
+      "class_index": 4,
+      "is_calibrated": false,
+      "is_unknown": false,
+      "probabilities": {
+        "background": 0.09806973487138748,
+        "expand_pulse": 0.0027503399178385735,
+        "oscillate_vertical": 0.04960544407367706,
+        "slide_left": 0.23103922605514526,
+        "slide_right": 0.6185352802276611
+      }
+    },
+    {
+      "label": "slide_left",
+      "start": 6.6,
+      "end": 8.133333333333333,
+      "duration": 1.5333333333333332,
+      "confidence": 0.5190603137016296,
+      "model_id": "cnn_lstm:cnn_lstm_best",
+      "class_index": 3,
+      "is_calibrated": false,
+      "is_unknown": false,
+      "probabilities": {
+        "background": 0.1032724678516388,
+        "expand_pulse": 0.0028033882845193148,
+        "oscillate_vertical": 0.11234556138515472,
+        "slide_left": 0.5190603137016296,
+        "slide_right": 0.2625182867050171
+      }
+    }
+  ],
+  "window_scores": [
+    {
+      "start": 0.0,
+      "end": 1.5333333333333332,
+      "center_time": 0.7666666666666666,
+      "probabilities": [
+        0.8057417869567871,
+        0.0020219276193529367,
+        0.04123010113835335,
+        0.06778242439031601,
+        0.08322378247976303
+      ],
+      "predicted_index": 0,
+      "predicted_label": "background",
+      "confidence": 0.8057417869567871
+    },
+    {
+      "start": 0.6,
+      "end": 2.1333333333333337,
+      "center_time": 1.366666666666667,
+      "probabilities": [
+        0.41203078627586365,
+        0.002785647287964821,
+        0.06253261119127274,
+        0.18717581033706665,
+        0.3354751467704773
+      ],
+      "predicted_index": 0,
+      "predicted_label": "background",
+      "confidence": 0.41203078627586365
+    },
+    {
+      "start": 1.2,
+      "end": 2.7333333333333334,
+      "center_time": 1.9666666666666668,
+      "probabilities": [
+        0.09806973487138748,
+        0.0027503399178385735,
+        0.04960544407367706,
+        0.23103922605514526,
+        0.6185352802276611
+      ],
+      "predicted_index": 4,
+      "predicted_label": "slide_right",
+      "confidence": 0.6185352802276611
+    },
+    {
+      "start": 1.8,
+      "end": 3.3333333333333335,
+      "center_time": 2.566666666666667,
+      "probabilities": [
+        0.0238180048763752,
+        0.0029218397103250027,
+        0.06129426509141922,
+        0.18810904026031494,
+        0.7238568663597107
+      ],
+      "predicted_index": 4,
+      "predicted_label": "slide_right",
+      "confidence": 0.7238568663597107
+    },
+    {
+      "start": 2.4,
+      "end": 3.9333333333333336,
+      "center_time": 3.166666666666667,
+      "probabilities": [
+        0.07507970929145813,
+        0.0037120147608220577,
+        0.10982345044612885,
+        0.15154987573623657,
+        0.6598349213600159
+      ],
+      "predicted_index": 4,
+      "predicted_label": "slide_right",
+      "confidence": 0.6598349213600159
+    },
+    {
+      "start": 3.0,
+      "end": 4.533333333333333,
+      "center_time": 3.7666666666666666,
+      "probabilities": [
+        0.33772706985473633,
+        0.0036736642941832542,
+        0.116132453083992,
+        0.11165182292461395,
+        0.4308149218559265
+      ],
+      "predicted_index": 4,
+      "predicted_label": "slide_right",
+      "confidence": 0.4308149218559265
+    },
+    {
+      "start": 3.6,
+      "end": 5.133333333333333,
+      "center_time": 4.366666666666666,
+      "probabilities": [
+        0.7415891289710999,
+        0.0024740074295550585,
+        0.07046657800674438,
+        0.047300953418016434,
+        0.1381693035364151
+      ],
+      "predicted_index": 0,
+      "predicted_label": "background",
+      "confidence": 0.7415891289710999
+    },
+    {
+      "start": 4.2,
+      "end": 5.733333333333333,
+      "center_time": 4.966666666666667,
+      "probabilities": [
+        0.790668249130249,
+        0.0033472070936113596,
+        0.06657351553440094,
+        0.05784379690885544,
+        0.08156722784042358
+      ],
+      "predicted_index": 0,
+      "predicted_label": "background",
+      "confidence": 0.790668249130249
+    },
+    {
+      "start": 4.8,
+      "end": 6.333333333333333,
+      "center_time": 5.566666666666666,
+      "probabilities": [
+        0.4393119215965271,
+        0.006122634280472994,
+        0.19628776609897614,
+        0.1313626915216446,
+        0.22691494226455688
+      ],
+      "predicted_index": 0,
+      "predicted_label": "background",
+      "confidence": 0.4393119215965271
+    },
+    {
+      "start": 5.4,
+      "end": 6.933333333333333,
+      "center_time": 6.166666666666666,
+      "probabilities": [
+        0.14869549870491028,
+        0.006191715598106384,
+        0.32505255937576294,
+        0.18488813936710358,
+        0.3351720869541168
+      ],
+      "predicted_index": 4,
+      "predicted_label": "slide_right",
+      "confidence": 0.3351720869541168
+    },
+    {
+      "start": 6.0,
+      "end": 7.533333333333333,
+      "center_time": 6.766666666666667,
+      "probabilities": [
+        0.04805757477879524,
+        0.004144872538745403,
+        0.24203012883663177,
+        0.36928749084472656,
+        0.33647993206977844
+      ],
+      "predicted_index": 3,
+      "predicted_label": "slide_left",
+      "confidence": 0.36928749084472656
+    },
+    {
+      "start": 6.6,
+      "end": 8.133333333333333,
+      "center_time": 7.366666666666666,
+      "probabilities": [
+        0.1032724678516388,
+        0.0028033882845193148,
+        0.11234556138515472,
+        0.5190603137016296,
+        0.2625182867050171
+      ],
+      "predicted_index": 3,
+      "predicted_label": "slide_left",
+      "confidence": 0.5190603137016296
+    },
+    {
+      "start": 7.2,
+      "end": 8.733333333333333,
+      "center_time": 7.966666666666667,
+      "probabilities": [
+        0.386630117893219,
+        0.0026336917653679848,
+        0.10076630115509033,
+        0.33018940687179565,
+        0.1797805279493332
+      ],
+      "predicted_index": 0,
+      "predicted_label": "background",
+      "confidence": 0.386630117893219
+    },
+    {
+      "start": 7.8,
+      "end": 9.333333333333334,
+      "center_time": 8.566666666666666,
+      "probabilities": [
+        0.745620608329773,
+        0.002493868814781308,
+        0.07969634234905243,
+        0.08882322907447815,
+        0.08336597681045532
+      ],
+      "predicted_index": 0,
+      "predicted_label": "background",
+      "confidence": 0.745620608329773
+    },
+    {
+      "start": 8.4,
+      "end": 9.466666666666667,
+      "center_time": 8.933333333333334,
+      "probabilities": [
+        0.9294795989990234,
+        0.0017644859617576003,
+        0.03847147896885872,
+        0.015548713505268097,
+        0.014735652133822441
+      ],
+      "predicted_index": 0,
+      "predicted_label": "background",
+      "confidence": 0.9294795989990234
+    }
+  ],
+  "metadata": {
+    "fps": 15.0,
+    "clip_duration": 1.5,
+    "overlap": 0.6,
+    "confidence_threshold": 0.38,
+    "note": "Confidence scores are uncalibrated softmax scores."
+  },
+  "statistics": {
+    "total_segments": 2,
+    "total_action_duration_sec": 4.866666666666666,
+    "per_action": {
+      "slide_left": {
+        "count": 1,
+        "total_duration_sec": 1.5333333333333332,
+        "mean_duration_sec": 1.5333333333333332,
+        "min_duration_sec": 1.5333333333333332,
+        "max_duration_sec": 1.5333333333333332
+      },
+      "slide_right": {
+        "count": 1,
+        "total_duration_sec": 3.333333333333333,
+        "mean_duration_sec": 3.333333333333333,
+        "min_duration_sec": 3.333333333333333,
+        "max_duration_sec": 3.333333333333333
+      }
+    }
+  }
+}

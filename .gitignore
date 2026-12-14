@@ -1,0 +1,22 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Local datasets & large temporary caches (keep curated release demos/reports explicitly tracked)
+data/
+tmp/
+tmp_experiments/
+tmp_quickstart/
+.motiongraph_cache/
+*.avi
+*.mkv
+*.mov
+*.webm
+!examples/assets/*
+!reports/**/*
